@@ -6,7 +6,7 @@ up to:**call that function inside a pair of nested while loops to printf out a f
 
 
 
-Adjust your simple poetry server to serve this flag to a web browser.  Put the html tags <PRE> and </PRE> around your flag picture so that it doesn't get mushed onto one line.
+Adjust your simple poetry server to serve this flag to a web browser.  Put the html tags PRE and /PRE around your flag picture so that it doesn't get mushed onto one line.
 
 
 
